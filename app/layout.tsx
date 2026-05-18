@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Your site",
-  description: "Built with siteloop",
+  title: "Sausage Dog",
+  description: "Long of body, short of leg, big of heart.",
 };
 
 export default function RootLayout({

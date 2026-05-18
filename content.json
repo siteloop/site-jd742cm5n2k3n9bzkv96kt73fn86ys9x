@@ -1,4 +1,20 @@
 {
-  "heading": "Your site",
-  "subheading": "Edit this with a prompt to make it yours."
+  "heading": "Sausage Dog",
+  "subheading": "Long of body, short of leg, big of heart. The internet's most beloved hot dog on paws.",
+  "emoji": "🌭",
+  "facts": [
+    {
+      "title": "Built for badgers",
+      "body": "Dachshunds were bred in 17th-century Germany to dig into burrows and flush out badgers. The name literally means 'badger dog'."
+    },
+    {
+      "title": "Three coats, two sizes",
+      "body": "They come in smooth, long-haired and wire-haired varieties, in standard and miniature sizes."
+    },
+    {
+      "title": "Loud for their size",
+      "body": "That deep, booming bark was bred in on purpose — so hunters above ground could hear them underground."
+    }
+  ],
+  "footer": "Made with love and very short legs."
 }
